@@ -93,7 +93,7 @@ function AuthScreen({ mode }) {
   };
 
   return (
-    <div className="min-h-[calc(100vh-70px)] bg-[#FAF7F0] py-10 md:py-16 px-4">
+    <div className="min-h-[calc(100vh-70px)] bg-[#bfbbb0] py-10 md:py-16 px-4">
 
       <div className="max-w-6xl mx-auto">
 
@@ -105,7 +105,7 @@ function AuthScreen({ mode }) {
 
             <div className="inline-flex items-center gap-2 rounded-full bg-sky-soft px-4 py-2 text-sm font-bold text-navy-800 mb-6">
               {/* <FiBookOpen /> */}
-              Your learning journey starts here
+              Your Future building journey starts here
             </div>
 
             <h1 className="text-4xl md:text-5xl font-extrabold text-navy-900 leading-tight">
@@ -211,7 +211,7 @@ function AuthScreen({ mode }) {
 
           <div className="w-full max-w-md mx-auto lg:ml-auto">
 
-            <div className="bg-white rounded-3xl shadow-xl shadow-navy-900/5 border border-navy-800/5 p-6 sm:p-9">
+            <div className="bg-[#ebeae8] rounded-3xl shadow-xl shadow-navy-900/5 border border-navy-800/5 p-6 sm:p-9">
 
               {/* Form heading */}
 

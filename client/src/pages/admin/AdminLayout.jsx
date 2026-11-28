@@ -18,9 +18,9 @@ const links = [
 
 export default function AdminLayout() {
   return (
-    <div className="container-storiist py-8 sm:py-10">
+    <div className="container-storiisto py-8 sm:py-10">
       <div className="mb-7">
-        <p className="text-sm text-navy-800/50">storiist Management</p>
+        <p className="text-sm text-navy-800/50">storiisto Management</p>
         <h1 className="text-2xl sm:text-3xl font-extrabold mt-1">
           Admin Dashboard
         </h1>

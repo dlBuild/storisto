@@ -111,7 +111,7 @@ export default function Home() {
 
               <Link
                 to={user ? '/options?free=1' : '/register'}
-                className="btn-primary inline-flex items-center gap-2"
+                className="btn-primary inline-flex items-center gap-2 animate-pulse"
               >
                 {user ? 'Explore For Free' : 'Get Started'}
                 <FiArrowRight />
@@ -141,64 +141,113 @@ export default function Home() {
           </div>
 
           {/* Statistic Card */}
-          <div className="relative">
+          
+<div className="relative group">
 
-            <div className="relative bg-navy-700 border border-white/10 rounded-2xl p-4 md:p-6 shadow-2xl">
+  {/* Background glow */}
+  <div className="absolute -inset-3 bg-sky-brand/20 rounded-[2rem] blur-2xl opacity-50 group-hover:opacity-90 transition duration-700" />
 
-              <div className="flex justify-between items-center mb-6">
-                <span className="text-xs uppercase tracking-[0.18em] font-bold text-cream-soft/50">
-                  The reality behind the numbers
-                </span>
+  <div className="relative overflow-hidden rounded-3xl border border-white/10 bg-[#101F38] p-5 md:p-7 shadow-2xl">
 
-                <span className="w-2 h-2 rounded-full bg-amber" />
-              </div>
+    {/* Decorative elements */}
+    <div className="absolute -right-20 -top-20 h-56 w-56 rounded-full bg-sky-brand/10 blur-3xl" />
+    <div className="absolute -bottom-20 -left-16 h-48 w-48 rounded-full bg-amber/10 blur-3xl" />
 
-              <div className="bg-cream rounded-xl p-7 md:p-5 text-navy-800">
+    {/* Header */}
+    <div className="relative flex justify-between items-center mb-5">
+      <div>
+        <p className="text-[10px] md:text-xs uppercase tracking-[0.22em] font-bold text-cream-soft/50">
+          Beyond the numbers
+        </p>
+        <h3 className="text-cream-soft font-bold text-lg mt-1">
+          The Reality Check.
+        </h3>
+      </div>
 
-                <p className="text-5xl md:text-5xl font-extrabold tracking-tight">
-                  {c.stat.value}
-                </p>
+      <div className="flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-4">
+        <span className="h-2 w-2 rounded-full bg-amber animate-pulse" />
+        <span className="text-[10px] font-semibold text-cream-soft/70">
+          KNOW THE FACTS
+        </span>
+      </div>
+    </div>
 
-                <p className="mt-3 text-base md:text-lg font-bold leading-snug">
-                  {c.stat.label}
-                </p>
+    {/* Main statistic */}
+    <div className="relative rounded-2xl bg-gradient-to-br from-[#F5F0E5] via-[#FFF9ED] to-[#E6F2F8] p-6 md:p-4 overflow-hidden">
 
-                <div className="mt-7 pt-4 border-t border-navy-800/10">
-                  <p className="text-xs text-navy-800/50">
-                    Source: {c.stat.source}
-                  </p>
+      <div className="absolute -right-8 -top-8 h-40 w-40 rounded-full border-[22px] border-sky-brand/5" />
+      <div className="absolute right-8 top-8 h-3 w-3 rounded-full bg-amber" />
 
-                  <div className="grid grid-cols-2 gap-3 mt-4">
+      <div className="relative">
+        <span className="text-xs font-bold uppercase tracking-widest text-navy-800/50">
+          Did you know?
+        </span>
 
-                <div className="rounded-lg bg-sky-brand/90 p-4 h-12 flex items-center">
-                  <Link
-                to="/options" className="text-sm font-bold text-white">
-                    Learn with direction.
-                  </Link>
-              {/* <Link
-                to="/options"
-                className="inline-flex items-center justify-center px-6 py-3 rounded-lg border border-cream-soft/30 text-cream-soft font-bold hover:bg-cream-soft/10 transition"
-              >
-                Explore Solutions
-              </Link> */}
-                </div>
+        <p className="mt-4 text-6xl md:text-7xl font-black tracking-tighter text-navy-800 leading-none">
+          {c.stat.value}
+        </p>
 
-                <div className="rounded-lg bg-amber p-4 h-12 flex items-center">
-                  <Link
-                to="/options" className="text-sm flex font-bold text-navy-800">
-                    Build with purpose.
-                  </Link>
-                </div>
+        <p className="mt-4 text-base md:text-xl font-bold text-navy-800 leading-snug max-w-sm">
+          {c.stat.label}
+        </p>
+      </div>
 
-              </div>
-                </div>
+      <div className="relative mt-2 flex items-center justify-between border-t border-navy-800/10 pt-4">
+        <p className="text-[10px] md:text-xs text-navy-800/50 max-w-[75%]">
+          Source: {c.stat.source}
+        </p>
 
-              </div>
+        <div className="h-9 w-9 rounded-full bg-navy-800 flex items-center justify-center shrink-0">
+          <span className="text-amber text-lg">↗</span>
+        </div>
+      </div>
+    </div>
 
-              
-            </div>
+    {/* Bottom action section */}
+    <div className="relative mt-6">
+      <p className="text-xs font-semibold text-cream-soft/50 mb-1 uppercase tracking-widest">
+        Your next move starts here
+      </p>
 
-          </div>
+      <div className="grid grid-cols-2 gap-3 p-4 h-12 flex items-center">
+
+        <Link
+          to="/options"
+          className="group/link rounded-xl bg-sky-brand px-2 py-4 md:p-4 flex flex-col justify-between min-h-[100px] hover:-translate-y-1 hover:shadow-lg hover:shadow-sky-brand/20 transition duration-300"
+        >
+          {/* <span className="text-xl">↗</span> */}
+          <span className="text-xs md:text-sm font-bold text-white">
+            Learn with direction.
+          </span>
+        </Link>
+
+        <Link
+          to="/options"
+          className="group/link rounded-xl bg-amber px-3 py-4 md:p-4 flex flex-col justify-between min-h-[100px] hover:-translate-y-1 hover:shadow-lg hover:shadow-amber/20 transition duration-300"
+        >
+          {/* <span className="text-xl text-navy-800">✳</span> */}
+          <span className="text-xs md:text-sm font-bold text-navy-800">
+            Build with purpose.
+          </span>
+        </Link>
+
+      </div>
+    </div>
+
+    {/* Footer branding */}
+    {/* <div className="relative mt-7 pt-4 border-t border-white/10 flex justify-between items-center">
+      <span className="text-xs font-black tracking-[0.25em] text-cream-soft/70">
+        storiisto
+      </span>
+
+      <span className="text-[10px] text-cream-soft/40 tracking-wide">
+        YOUR FUTURE. YOUR MOVE.
+      </span>
+    </div> */}
+
+  </div>
+</div>
+
 
         </div>
       </section>
@@ -352,7 +401,7 @@ export default function Home() {
 
           <SectionHeading
             tag="Our Approach"
-            title="Turn Uncertainty Into Action"
+            title="Turn Your Uncertainties Into Actions"
           />
 
           <div className="grid md:grid-cols-3 gap-5">
@@ -362,8 +411,8 @@ export default function Home() {
 
               const titles = [
                 'Career Clarity',
-                'Structured Learning Roadmaps',
-                'Career Preparation Resources'
+                'Structured Learning',
+                'Career Solutions'
               ];
 
               const descriptions = [
@@ -378,14 +427,16 @@ export default function Home() {
                   className="bg-white rounded-2xl p-7 border border-navy-800/10 hover:shadow-lg transition duration-300"
                 >
 
-                  <div className="w-14 h-14 rounded-xl bg-mint text-navy-800 flex items-center justify-center">
+                  {/* <div> */}
                     {/* <Icon size={25} /> */}
-                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRj0VMZLqHm9fsHguR5hkwu2MRRh3WjpGrjPJWJ_vO4CtMcjYLq5yCkfVOG&s=10" alt="" />
-                  </div>
+                    {/* <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRj0VMZLqHm9fsHguR5hkwu2MRRh3WjpGrjPJWJ_vO4CtMcjYLq5yCkfVOG&s=10" alt="" /> */}
+                  {/* </div> */}
 
-                  <h3 className="mt-6 text-xl font-extrabold text-navy-800">
-                    {titles[i] || s.title}
-                  </h3>
+                  <div className="w-70 h-14 rounded-xl bg-mint/25 text-navy-800 flex items-center justify-center text-center font-extrabold">
+                    <h3 className="text-xl font-extrabold text-navy-800">
+                      {titles[i] || s.title}
+                    </h3>
+                  </div>
 
                   <p className="mt-3 text-navy-800/65 leading-7">
                     {descriptions[i] || s.text}

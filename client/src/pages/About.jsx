@@ -29,7 +29,7 @@ export default function About() {
     },
     {
       number: '05',
-      title: 'Digital Guides & Learning Resources',
+      title: 'Digital Guides & Learning Solutions',
       description:
         'Access carefully structured documents, practical guides, worksheets and learning materials designed to help you understand problems and take meaningful action.',
     },
@@ -156,7 +156,7 @@ export default function About() {
             A Small Beginning. A Bigger Purpose.
           </h2>
           <p className="text-navy-800/60 mt-3 font-medium">
-            From a simple idea in 2022 to a growing platform.
+            From a simple idea to a growing platform by Arabaj - <span className="font-bold">storiisto</span>.
           </p>
         </div>
 
@@ -460,7 +460,12 @@ export default function About() {
             </p>
           </div>
 
-          <p className="text-xl font-extrabold text-navy-900 mt-8 mb-7">
+
+          <p className="text-md font-extrabold text-green-900 mt-8 mb-7">
+            Made with care. Built for your growth. Designed to help you move forward. <br /> By storiisto - Arabaj.
+          </p>
+          
+          <p className="text-sm font-extrabold text-sky-900 mt-8 mb-7">
             Start with a free account. Explore what helps you. Keep growing with us.
           </p>
 
@@ -513,15 +518,15 @@ export default function About() {
       {/* FINAL BRAND MESSAGE */}
       <section className="bg-navy-900 text-cream-soft py-16">
         <div className="container-storiisto text-center">
-          <h2 className="text-2xl md:text-4xl font-extrabold">
-            One Step at a Time. One Better Future at a Time.
+          <h2 className="text-2xl text-white/80 md:text-4xl font-extrabold">
+            One Right Step at a Time.
           </h2>
 
-          <p className="text-cream-soft/65 mt-5 text-lg">
-            storiisto — Your Growth, Our Purpose.
+          <p className="text-white mt-5 text-lg">
+            storiisto - Your Growth, Our Purpose.
           </p>
 
-          <p className="text-cream-soft/45 mt-3 text-sm">
+          <p className="text-cream-soft/65 mt-3 text-sm">
             We started with a simple idea. We are building with a
             bigger purpose. And we hope to grow alongside every
             person who believes their future can be better.

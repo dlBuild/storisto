@@ -10,9 +10,9 @@ import { useState } from 'react';
  */
 const CONTACT = {
   business: import.meta.env.VITE_BUSINESS_NAME || 'storiisto',
-  email: import.meta.env.VITE_SUPPORT_EMAIL || 'support@example.com',
-  phone: import.meta.env.VITE_SUPPORT_PHONE || '+91 00000 00000',
-  address: import.meta.env.VITE_BUSINESS_ADDRESS || 'Your registered business address, City, State, PIN, India',
+  email: import.meta.env.VITE_SUPPORT_EMAIL || 'journeyinlife247@gmail.com',
+  phone: import.meta.env.VITE_SUPPORT_PHONE || 'Right now you can reach us only via email. We will reply within 2 working days.',
+  address: import.meta.env.VITE_BUSINESS_ADDRESS || 'India',
 };
 
 const P = ({ children }) => <p className="leading-relaxed text-navy-800/80">{children}</p>;
@@ -886,9 +886,9 @@ export default function Legal({ page }) {
 //  */
 // const CONTACT = {
 //   business: import.meta.env.VITE_BUSINESS_NAME || 'storiisto',
-//   email: import.meta.env.VITE_SUPPORT_EMAIL || 'support@example.com',
+//   email: import.meta.env.VITE_SUPPORT_EMAIL || 'journeyinlife247@gmail.com',
 //   phone: import.meta.env.VITE_SUPPORT_PHONE || '+91 00000 00000',
-//   address: import.meta.env.VITE_BUSINESS_ADDRESS || 'Your registered business address, City, State, PIN, India',
+//   address: import.meta.env.VITE_BUSINESS_ADDRESS || 'India',
 // };
 
 // const P = ({ children }) => <p className="leading-relaxed text-navy-800/80">{children}</p>;

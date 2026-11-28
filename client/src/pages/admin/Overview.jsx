@@ -153,7 +153,7 @@ export default function Overview() {
     <div className="space-y-8">
 
       {/* Header */}
-      <div className="flex flex-wrap items-center justify-between gap-3">
+      <div className="flex flex-wrap items-center justify-between gap-2">
         <div>
           <p className="text-sm text-navy-800/50">
             Business performance

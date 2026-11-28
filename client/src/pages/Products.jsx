@@ -68,7 +68,7 @@ export default function Products() {
           <div className="max-w-1xl">
 
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-white/15 bg-white/5 text-sky-200 text-xs font-bold uppercase tracking-widest">
-              <FiBookOpen />
+              {/* <FiBookOpen /> */}
               storiisto Solutions
             </div>
 
@@ -154,7 +154,20 @@ export default function Products() {
               All Solutions
             </button>
 
-            <button
+<button
+  className={`${chip(freeOnly)} border-2 border-emerald-500 font-semibold ${
+    freeOnly ? 'bg-emerald-600/10 text-navy-800' : 'bg-emerald-50 text-emerald-700'
+  }`}
+  onClick={() => {
+    const next = new URLSearchParams(params);
+    if (freeOnly) next.delete('free');
+    else next.set('free', '1');
+    setParams(next, { replace: true });
+  }}
+>
+  Free Solutions
+</button>
+            {/* <button
               className={chip(freeOnly)}
               onClick={() => {
                 const next = new URLSearchParams(params);
@@ -163,8 +176,8 @@ export default function Products() {
                 setParams(next, { replace: true });
               }}
             >
-              Free Resources
-            </button>
+              Free Solutions
+            </button> */}
 
             {CATEGORIES.map(([k, label]) => (
               <button
@@ -206,23 +219,34 @@ export default function Products() {
               </div>
 
               <h3 className="mt-6 text-xl font-extrabold text-navy-900">
-                No solutions found
+                Solutions are Coming Soon!
+                {/* No solutions found */}
               </h3>
 
               <p className="mt-2 text-navy-800/60 max-w-md mx-auto">
-                We couldn't find anything matching your search.
-                Try a different keyword or explore all available solutions.
+              The Team is working for your growth. Right now follow us on social media platforms to stay updated about solutions.
+                {/* We couldn't find anything matching your search.
+                Try a different keyword or explore all available solutions. */}
               </p>
 
               <button
+                className="mt-7 inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-navy-800 text-white font-bold hover:bg-navy-900 transition"
+              >
+                Follow us on social media platforms
+                <FiArrowRight />
+              </button>
+
+              {/* Uncomment this below button when Solutions are Available and comment above Follow social media button*/}
+              {/* <button
                 onClick={() => {
                   setQ('');
                   setParams({}, { replace: true });
                 }}
                 className="mt-7 inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-navy-800 text-white font-bold hover:bg-navy-900 transition"
               >
-                Explore all solutions <FiArrowRight />
-              </button>
+                Explore all solutions 
+                <FiArrowRight />
+              </button> */}
             </div>
           ) : (
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
